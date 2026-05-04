@@ -7,12 +7,11 @@ import com.krakedev.figuras.Triangulo;
 public class TestFiguras {
 
 	public static void main(String[] args) {
-		Figura f1=new Figura();
-		f1.setNombre("Mario");
-		f1.setColor("Marron");
-		Cuadrado c1=new Cuadrado();
-		Triangulo t1=new Triangulo();
+		Figura f1=new Figura("Mara","Amarillo");
+		Cuadrado c1=new Cuadrado("Cul","Rojo");
+		Triangulo t1=new Triangulo("Lich","Azul");
 		
+		System.out.println(f1);
 		System.out.println(c1);
 		System.out.println(t1);
 		
