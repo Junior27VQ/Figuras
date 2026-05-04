@@ -6,7 +6,8 @@ public class Cuadrado extends Figura {
 	public Cuadrado(String nombre, String color) {
 		super(nombre, color);
 	}
-	public Cuadrado(int lado) {
+	public Cuadrado(String nombre, String color, int lado) {
+		super(nombre, color);
 		this.lado=lado;
 	}
 	public int calcularPerimetro() {

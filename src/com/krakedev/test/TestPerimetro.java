@@ -9,18 +9,15 @@ import com.krakedev.figuras.Triangulo;
 public class TestPerimetro {
 
 	public static void main(String[] args) {
-		Figura f1=new Figura("Mara","Amarillo");
-		Cuadrado c1=new Cuadrado("Cul","Rojo");
-		Triangulo t1=new Triangulo("Lich","Azul");
-		Rectangulo r1=new Rectangulo("Holl","Berde");
+		Figura f1=new Cuadrado("Cuadrado","Rojo",5);
+		Figura f2=new Rectangulo("Rectangulo","Azul",4,7);
+		Figura f3=new Triangulo("Triangulo","Amarillo",5,6,7);
 		Graficador g1=new Graficador();
+		g1.graficar(f1);
+		g1.graficar(f2);
+		g1.graficar(f3);
 		
-		int resultado1=c1.calcularPerimetro();
-		int resultado2=r1.calcularPerimetro();
-		
-		System.out.println("**********RESULTADO**************");
-		System.out.println(resultado1);
-		System.out.println(resultado2);
+
 	}
 
 }
