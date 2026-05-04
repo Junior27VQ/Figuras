@@ -1,9 +1,9 @@
 package com.krakedev.figuras;
 
 public class Triangulo extends Figura {
-	private int a;
-	private int b;
-	private int c;
+	private int a;//altura
+	private int b;//base
+	private int c;//lado
 
 	public Triangulo(String nombre, String color) {
 		super(nombre, color);
@@ -16,6 +16,9 @@ public class Triangulo extends Figura {
 	}
 	public int calcularPerimetro() {
 		return a+b+c;
+	}
+	public double calcularArea() {
+		return (b*a)/2;
 	}
 
 }
